@@ -1,0 +1,20 @@
+[
+  {
+    "id": "STU-1001",
+    "name": "Aline Uwimana",
+    "email": "student@nexora.test",
+    "password": "student123",
+    "role": "student",
+    "programme": "Software Engineering & AI",
+    "level": "Year 2"
+  },
+  {
+    "id": "STF-2001",
+    "name": "Dr. Jean Bosco Habimana",
+    "email": "staff@nexora.test",
+    "password": "staff123",
+    "role": "staff",
+    "department": "School of Digital Innovation",
+    "title": "Programme Coordinator"
+  }
+]
